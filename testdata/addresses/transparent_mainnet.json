@@ -1,0 +1,12 @@
+{
+  "input": "t1Hsc1LR8yKnbbe3twRp88p6vFfC5t7DLbs",
+  "expected_output": {
+    "valid": true,
+    "network": "mainnet",
+    "kind": "transparent",
+    "normalized": "t1Hsc1LR8yKnbbe3twRp88p6vFfC5t7DLbs"
+  },
+  "expected_error_code": "",
+  "upstream_reference": "zcash_address::encoding::tests::transparent"
+}
+

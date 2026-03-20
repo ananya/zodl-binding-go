@@ -1,0 +1,12 @@
+{
+  "uri": "zcash:ztestsapling1n65uaftvs2g7075q2x2a04shfk066u3lldzxsrprfrqtzxnhc9ps73v4lhx4l9yfxj46sl0q90k?amount=3768769.02796286&message=",
+  "request": {
+    "address": "ztestsapling1n65uaftvs2g7075q2x2a04shfk066u3lldzxsrprfrqtzxnhc9ps73v4lhx4l9yfxj46sl0q90k",
+    "amount_zatoshis": 376876902796286,
+    "message": ""
+  },
+  "rendered": "zcash:ztestsapling1n65uaftvs2g7075q2x2a04shfk066u3lldzxsrprfrqtzxnhc9ps73v4lhx4l9yfxj46sl0q90k?amount=3768769.02796286&message=",
+  "expected_error_code": "",
+  "upstream_reference": "zip321::test_zip321_parse_simple"
+}
+

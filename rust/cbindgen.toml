@@ -1,0 +1,4 @@
+language = "C"
+include_guard = "ZODL_ZCASH_H"
+pragma_once = true
+

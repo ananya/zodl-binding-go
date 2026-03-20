@@ -1,0 +1,12 @@
+{
+  "input": "ztestsapling1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqfhgwqu",
+  "expected_output": {
+    "valid": true,
+    "network": "testnet",
+    "kind": "sapling",
+    "normalized": "ztestsapling1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqfhgwqu"
+  },
+  "expected_error_code": "",
+  "upstream_reference": "zcash_address::encoding::tests::sapling"
+}
+

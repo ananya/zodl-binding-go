@@ -1,0 +1,7 @@
+{
+  "uri": "https://example.com",
+  "request": null,
+  "rendered": "",
+  "expected_error_code": "parse_error",
+  "upstream_reference": "zip321::Zip321Error::ParseError"
+}

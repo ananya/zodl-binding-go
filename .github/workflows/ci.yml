@@ -1,0 +1,44 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.21.x"
+      - name: Cargo test
+        working-directory: rust
+        run: cargo test
+      - name: Install native library
+        env:
+          PREFIX: ${{ runner.temp }}/zodl-zcash
+          CARGO_TARGET_DIR: ${{ runner.temp }}/zodl-zcash-target
+        run: sh ./scripts/install_native.sh
+      - name: Go test
+        env:
+          PKG_CONFIG_PATH: ${{ runner.temp }}/zodl-zcash/lib/pkgconfig
+        run: go test ./...
+
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.21.x"
+      - name: cargo fmt
+        working-directory: rust
+        run: cargo fmt --check
+      - name: cargo clippy
+        working-directory: rust
+        run: cargo clippy -- -D warnings
+      - name: gofmt check
+        run: test -z "$(gofmt -l .)"

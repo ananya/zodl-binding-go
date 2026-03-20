@@ -1,0 +1,25 @@
+[package]
+name = "zodl-zcash-ffi"
+version = "0.1.0-alpha.1"
+edition = "2021"
+rust-version = "1.85.1"
+license = "MIT"
+description = "Alpha C ABI shim for Go bindings around selected Zcash Rust APIs"
+repository = "https://github.com/ananya/zodl-binding-go"
+build = "build.rs"
+
+[lib]
+name = "zodl_zcash"
+crate-type = ["staticlib"]
+
+[dependencies]
+once_cell = "1.19"
+percent-encoding = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+zcash_address = "0.9"
+zcash_protocol = { version = "0.6.0", features = ["std"] }
+zip321 = "0.5.0"
+
+[dev-dependencies]
+serde_json = "1"

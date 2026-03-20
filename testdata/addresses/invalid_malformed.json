@@ -1,0 +1,12 @@
+{
+  "input": "not-a-zcash-address",
+  "expected_output": {
+    "valid": false,
+    "network": "unknown",
+    "kind": "unknown",
+    "normalized": ""
+  },
+  "expected_error_code": "parse_error",
+  "upstream_reference": "zcash_address::ParseError::NotZcash"
+}
+

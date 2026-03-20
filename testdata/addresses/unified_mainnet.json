@@ -1,0 +1,12 @@
+{
+  "input": "u1qpatys4zruk99pg59gcscrt7y6akvl9vrhcfyhm9yxvxz7h87q6n8cgrzzpe9zru68uq39uhmlpp5uefxu0su5uqyqfe5zp3tycn0ecl",
+  "expected_output": {
+    "valid": true,
+    "network": "mainnet",
+    "kind": "unified",
+    "normalized": "u1qpatys4zruk99pg59gcscrt7y6akvl9vrhcfyhm9yxvxz7h87q6n8cgrzzpe9zru68uq39uhmlpp5uefxu0su5uqyqfe5zp3tycn0ecl"
+  },
+  "expected_error_code": "",
+  "upstream_reference": "zcash_address::encoding::tests::unified"
+}
+
